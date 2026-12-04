@@ -48,3 +48,12 @@ After joining the domain:
 * Logged in using a domain user account
 * Verified communication with the Domain Controller
 
+## Group Policy Management
+### Tasks Performed
+* Created Group Policy Objects
+* Linked GPOs to Organizational Units. Computer and User Configuration
+* Applied user and computer policies
+* Forced policy updates using gpupdate
+* Verified policy application
+
+
