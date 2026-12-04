@@ -36,4 +36,15 @@ Configured OUs to organize users, computers and groups from 2 branches, Boston a
 * Copied users and moved to other branch
 
 ## Joining a Client PC to the Domain
+### Tasks Performed
+* Configured the client VM to use the Domain Controller as its DNS server
+* Verified network connectivity between the client and Domain Controller
+* Joined the client workstation to the domain
+* Restarted the workstation to apply changes
+* Verified successful domain authentication
+### Validation
+After joining the domain:
+* Confirmed the computer account appeared in Active Directory Users and Computers
+* Logged in using a domain user account
+* Verified communication with the Domain Controller
 
