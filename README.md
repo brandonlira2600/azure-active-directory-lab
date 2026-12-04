@@ -35,3 +35,5 @@ Configured OUs to organize users, computers and groups from 2 branches, Boston a
 * Organized accounts within appropriate OUs
 * Copied users and moved to other branch
 
+## Joining a Client PC to the Domain
+
