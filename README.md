@@ -22,3 +22,16 @@ This project simulates a small enterprise Active Directory environment built in 
 * Promote server to Domain Controller
 
 ## Active Directory Administration
+### Organizational Unit Strucutre
+* Branches
+* Groups
+* Users
+* Computers
+Configured OUs to organize users, computers and groups from 2 branches, Boston and Chicago.
+
+### User and Group Management
+* Created user accounts
+* Created security groups
+* Organized accounts within appropriate OUs
+* Copied users and moved to other branch
+
