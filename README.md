@@ -65,4 +65,38 @@ After joining the domain:
 * Created DHCP reservations for devices requiring consistent IP addresses
 * Validated DHCP configuration server-side
 
+## Kerberos Authentication
+### Tasks Performed
+* Deployed the Kerberos authentication lab environment using Azure Deploy a Custom Template
+* Examined Ticket-Granting Tickets (TGTs) and Service Tickets
+* Accessed resources using DNS hostnames to trigger Kerberos authentication
+* Observed the relationship between the client workstation, Domain Controller, and service requests
+* Verified ticket issuance using built-in Windows tools
+### Key Concepts Demonstrated
+* Difference between a Ticket-Granting Ticket (TGT) and a Service Ticket
+* Importance of DNS name resolution in Kerberos authentication
+* What successful ticket issuance proves about authentication
+* Limitations of Kerberos tickets and what they do not validate
+### Validation
+* Verified TGT creation after domain logon
+* Verified Service Ticket issuance when accessing network resources
+* Confirmed successful Kerberos-based authentication using domain credentials
+
+
+## Project Summary
+This lab provided hands-on experience deploying and managing a Windows Server environment in Microsoft Azure. Throughout the project, I configured and administered Active Directory Domain Services, DNS, DHCP, Group Policy, domain-joined workstations, and Kerberos authentication.
+
+### Key skills demonstrated include:
+
+* Active Directory administration
+* User and group management
+* Organizational Unit design
+* DNS and DHCP configuration
+* Group Policy implementation
+* Domain workstation deployment
+* Kerberos authentication concepts
+* Windows Server administration
+* Azure virtual networking and infrastructure
+* Troubleshooting domain services and authentication issues
+### This project strengthened my understanding of enterprise identity, networking, authentication, and systems administration in a Windows-based environment.
 
