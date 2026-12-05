@@ -56,4 +56,13 @@ After joining the domain:
 * Forced policy updates using gpupdate
 * Verified policy application
 
+## DHCP Configuration
+### Tasks Performed
+*  Created multiple DHCP scopes
+* Configured exclusion ranges within each scope 
+* Configured DHCP options including Default Gateway and DNS Server settings
+* Modified and verified DHCP lease duration settings
+* Created DHCP reservations for devices requiring consistent IP addresses
+* Validated DHCP configuration server-side
+
 
